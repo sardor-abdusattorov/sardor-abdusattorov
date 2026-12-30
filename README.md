@@ -52,7 +52,3 @@ Behind a login there is more: the operator's customer portal with payments and I
 - **Frontend:** Vue, Nuxt, TypeScript
 - **Data:** PostgreSQL, MySQL, Redis
 - **Servers:** Ubuntu and RHEL, nginx, Docker, GitHub Actions, Zabbix
-
-New sites start from my own [filament-5-starter](https://github.com/sardor-abdusattorov/filament-5-starter): roles, activity log, translations and site settings are already in place.
-
-I work in Uzbek, Russian and English.
